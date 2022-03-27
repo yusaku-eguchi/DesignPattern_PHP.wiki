@@ -3,6 +3,6 @@ Bannerクラスが持つ以下のメソッド
 - showWithParen
 - showWithAster
 をそれぞれ、PrintInterface, PrintAbstractの持つ以下メソッド
--　printWeak
+- printWeak
 - printStrong
 にアダプト（適合）する。
