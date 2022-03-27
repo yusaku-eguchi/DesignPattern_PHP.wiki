@@ -6,4 +6,5 @@ Bannerクラスが持つ以下のメソッド
 をそれぞれ、PrintInterface, PrintAbstractの持つ以下メソッド
 - printWeak
 - printStrong
+
 にアダプト（適合）する。
